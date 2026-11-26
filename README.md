@@ -1,10 +1,10 @@
                         # Trabalho-de-Linguagem-Tecnica---Unimon-ADS-2-N-A-
 
                                               *Alunos*
-                                          Vitor Fernandes Viana
-                                          Matheus
-                                          João
-                                          Vinicius
+                                          Vitor Fernandes Viana           RA:26002893-2
+                                          Matheus                         RA:26011168-2
+                                          João                            RA:26001900-2
+                                          Vinicius                        RA:26006479-2
 
                                       ------UniMon------
 Unimon é um jogo de luta pokemon, desenvolvido como projeto academico.
